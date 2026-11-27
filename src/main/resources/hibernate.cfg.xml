@@ -2,20 +2,47 @@
 <!DOCTYPE hibernate-configuration PUBLIC
         "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
         "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
 <hibernate-configuration>
     <session-factory>
-        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
-        <property name="hibernate.connection.url">jdbc:mysql://localhost:3307/ad</property>
-        <property name="hibernate.connection.username">user</property>
-        <property name="hibernate.connection.password">pwd</property>
 
-        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
-        <property name="hibernate.hbm2ddl.auto">validate</property>
-        <property name="hibernate.show_sql">true</property>
-        <property name="hibernate.format_sql">true</property>
-        <property name="hibernate.current_session_context_class">thread</property>
+        <property name="hibernate.connection.driver_class">
+            org.postgresql.Driver
+        </property>
 
-        <mapping class="models.Equipo"/>
-        <mapping class="models.Compra"/>
+        <property name="hibernate.connection.url">
+            jdbc:postgresql://aws-0-eu-west-1.pooler.supabase.com:5432/postgres
+        </property>
+
+        <property name="hibernate.connection.username">
+            postgres.jwgqmcgkmtptrnxdyeiw
+        </property>
+
+        <property name="hibernate.connection.password">
+            lF7YB1ZtRYenNhqQ
+        </property>
+
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.PostgreSQLDialect
+        </property>
+
+        <property name="hibernate.hbm2ddl.auto">
+            validate
+        </property>
+
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <property name="hibernate.format_sql">
+            true
+        </property>
+
+        <property name="hibernate.current_session_context_class">
+            thread
+        </property>
+
+        <mapping class="Equipo"/>
+
     </session-factory>
 </hibernate-configuration>
